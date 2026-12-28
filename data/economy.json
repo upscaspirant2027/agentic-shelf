@@ -1,0 +1,561 @@
+{
+ "tables": [
+  [
+   [
+    "Measure",
+    "FY27 (BE)",
+    "FY26 (RE)"
+   ],
+   [
+    "Fiscal deficit",
+    "4.3% of GDP",
+    "4.4% of GDP"
+   ],
+   [
+    "Revenue deficit",
+    "1.5% of GDP",
+    "1.5% of GDP"
+   ],
+   [
+    "Central govt debt-to-GDP",
+    "55.6%",
+    "56.1%"
+   ],
+   [
+    "Capital expenditure",
+    "Rs 12.2 lakh crore (3.1% of GDP)",
+    "higher allocation YoY"
+   ]
+  ],
+  [
+   [
+    "What",
+    "Who publishes",
+    "One-liner"
+   ],
+   [
+    "Global Hunger Index",
+    "Concern Worldwide + Welthungerhilfe",
+    "Scores undernourishment, stunting, wasting, child mortality"
+   ],
+   [
+    "Human Development Index",
+    "UNDP",
+    "Health + education + income composite"
+   ],
+   [
+    "Global Competitiveness Index",
+    "World Economic Forum",
+    "Dropped by WEF in recent cycles, verify before citing"
+   ],
+   [
+    "World Economic Outlook",
+    "IMF",
+    "Global growth projections, twice yearly"
+   ],
+   [
+    "Economic Survey",
+    "Finance Ministry (CEA)",
+    "Released a day before the Budget"
+   ]
+  ],
+  [
+   [
+    "Ask",
+    "Answer"
+   ],
+   [
+    "Inflation target",
+    "4% CPI, band 2-6%, RBI Act Sec 45ZA"
+   ],
+   [
+    "MPC composition",
+    "6 members, Governor casting vote"
+   ],
+   [
+    "Repo / SDF / MSF (Dec 2026)",
+    "6.00 / 5.75 / 6.25 percent"
+   ],
+   [
+    "Current stance",
+    "Calibrated tightening"
+   ],
+   [
+    "CPI latest",
+    "6.1% (October 2026), first breach in 2 years"
+   ],
+   [
+    "FY27 growth / CPI forecasts (RBI)",
+    "7.5% / 5.3%"
+   ],
+   [
+    "Fiscal deficit FY27 BE",
+    "4.3% of GDP (FY26 RE 4.4%)"
+   ],
+   [
+    "Debt path",
+    "50±1% of GDP by 2030; 55.6% now"
+   ],
+   [
+    "Capex FY27 BE",
+    "Rs 12.2 lakh crore (3.1% of GDP)"
+   ],
+   [
+    "Nominal GDP growth FY27 BE",
+    "10%"
+   ],
+   [
+    "Payments bank deposit cap",
+    "Rs 2 lakh per customer"
+   ],
+   [
+    "DICGC cover",
+    "Rs 5 lakh per depositor per bank"
+   ],
+   [
+    "PSL norm",
+    "40% of adjusted net bank credit"
+   ]
+  ],
+  [
+   [
+    "Q",
+    "A",
+    "Q",
+    "A"
+   ],
+   [
+    "1",
+    "C (50 bps hike to 6.00%, 4 Dec 2026)",
+    "9",
+    "B"
+   ],
+   [
+    "2",
+    "C",
+    "10",
+    "B"
+   ],
+   [
+    "3",
+    "B",
+    "11",
+    "C"
+   ],
+   [
+    "4",
+    "B",
+    "12",
+    "A"
+   ],
+   [
+    "5",
+    "B (repo is a price instrument; CRR, SLR and OMOs are quantity instruments)",
+    "13",
+    "C"
+   ],
+   [
+    "6",
+    "B",
+    "14",
+    "B"
+   ],
+   [
+    "7",
+    "B",
+    "15",
+    "C"
+   ],
+   [
+    "8",
+    "A"
+   ]
+  ]
+ ],
+ "mcq_drills": [
+  {
+   "num": 1,
+   "text": null,
+   "answer": "C",
+   "q": "The RBI’s December 2026 MPC decision was",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Cut repo to 5.50%"
+    },
+    {
+     "letter": "B",
+     "text": "Hold at 5.50%"
+    },
+    {
+     "letter": "C",
+     "text": "Hike 50 bps to 6.00%"
+    },
+    {
+     "letter": "D",
+     "text": "Hike 25 bps to 5.75%"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "text": null,
+   "answer": "C",
+   "q": "The current monetary policy stance is",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Accommodative"
+    },
+    {
+     "letter": "B",
+     "text": "Neutral"
+    },
+    {
+     "letter": "C",
+     "text": "Calibrated tightening"
+    },
+    {
+     "letter": "D",
+     "text": "Withdrawal of accommodation"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "text": null,
+   "answer": "B",
+   "q": "CPI inflation breached the 6% upper tolerance in October 2026. Under the RBI Act, target failure is declared when",
+   "options": [
+    {
+     "letter": "A",
+     "text": "CPI exceeds 6% in any quarter"
+    },
+    {
+     "letter": "B",
+     "text": "Average CPI is outside the band for three consecutive quarters"
+    },
+    {
+     "letter": "C",
+     "text": "WPI exceeds CPI for two quarters"
+    },
+    {
+     "letter": "D",
+     "text": "Parliament passes a censure"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "text": null,
+   "answer": "B",
+   "q": "The standing deposit facility (SDF) rate after the December 2026 policy is",
+   "options": [
+    {
+     "letter": "A",
+     "text": "5.50%"
+    },
+    {
+     "letter": "B",
+     "text": "5.75%"
+    },
+    {
+     "letter": "C",
+     "text": "6.00%"
+    },
+    {
+     "letter": "D",
+     "text": "6.25%"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "text": null,
+   "answer": "B",
+   "q": "Which is NOT a quantitative instrument of monetary policy?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "CRR"
+    },
+    {
+     "letter": "B",
+     "text": "Repo rate"
+    },
+    {
+     "letter": "C",
+     "text": "SLR"
+    },
+    {
+     "letter": "D",
+     "text": "Open market operations"
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "text": null,
+   "answer": "B",
+   "q": "The MPC’s external members are appointed by",
+   "options": [
+    {
+     "letter": "A",
+     "text": "RBI Governor"
+    },
+    {
+     "letter": "B",
+     "text": "Central Government"
+    },
+    {
+     "letter": "C",
+     "text": "Parliament committee"
+    },
+    {
+     "letter": "D",
+     "text": "NITI Aayog"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "text": null,
+   "answer": "B",
+   "q": "Fiscal deficit FY27 (BE) is budgeted at",
+   "options": [
+    {
+     "letter": "A",
+     "text": "4.4% of GDP"
+    },
+    {
+     "letter": "B",
+     "text": "4.3% of GDP"
+    },
+    {
+     "letter": "C",
+     "text": "3.5% of GDP"
+    },
+    {
+     "letter": "D",
+     "text": "5.9% of GDP"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "text": null,
+   "answer": "A",
+   "q": "Primary deficit equals",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Fiscal deficit minus interest payments"
+    },
+    {
+     "letter": "B",
+     "text": "Revenue deficit minus grants"
+    },
+    {
+     "letter": "C",
+     "text": "Fiscal deficit minus revenue deficit"
+    },
+    {
+     "letter": "D",
+     "text": "Borrowings minus capex"
+    }
+   ]
+  },
+  {
+   "num": 9,
+   "text": null,
+   "answer": "B",
+   "q": "Under the FRBM framework, central government debt is targeted at",
+   "options": [
+    {
+     "letter": "A",
+     "text": "40% of GDP by 2027"
+    },
+    {
+     "letter": "B",
+     "text": "50±1% of GDP by 2030"
+    },
+    {
+     "letter": "C",
+     "text": "60% of GDP by 2026"
+    },
+    {
+     "letter": "D",
+     "text": "55% by 2031"
+    }
+   ]
+  },
+  {
+   "num": 10,
+   "text": null,
+   "answer": "B",
+   "q": "Payments banks may",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Lend against deposits"
+    },
+    {
+     "letter": "B",
+     "text": "Accept deposits up to Rs 2 lakh per customer"
+    },
+    {
+     "letter": "C",
+     "text": "Issue credit cards"
+    },
+    {
+     "letter": "D",
+     "text": "Set their own CRR"
+    }
+   ]
+  },
+  {
+   "num": 11,
+   "text": null,
+   "answer": "C",
+   "q": "Deposits up to how much are insured by DICGC per depositor per bank?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Rs 1 lakh"
+    },
+    {
+     "letter": "B",
+     "text": "Rs 2 lakh"
+    },
+    {
+     "letter": "C",
+     "text": "Rs 5 lakh"
+    },
+    {
+     "letter": "D",
+     "text": "Rs 10 lakh"
+    }
+   ]
+  },
+  {
+   "num": 12,
+   "text": null,
+   "answer": "A",
+   "q": "GDP at market prices minus GVA at basic prices equals",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Product taxes minus product subsidies"
+    },
+    {
+     "letter": "B",
+     "text": "Depreciation"
+    },
+    {
+     "letter": "C",
+     "text": "Net factor income from abroad"
+    },
+    {
+     "letter": "D",
+     "text": "Indirect taxes only"
+    }
+   ]
+  },
+  {
+   "num": 13,
+   "text": null,
+   "answer": "C",
+   "q": "RBI’s FY27 real GDP growth projection, after the December 2026 revision, is",
+   "options": [
+    {
+     "letter": "A",
+     "text": "6.8%"
+    },
+    {
+     "letter": "B",
+     "text": "7.1%"
+    },
+    {
+     "letter": "C",
+     "text": "7.5%"
+    },
+    {
+     "letter": "D",
+     "text": "7.9%"
+    }
+   ]
+  },
+  {
+   "num": 14,
+   "text": null,
+   "answer": "B",
+   "q": "The priority sector lending norm for domestic scheduled commercial banks is",
+   "options": [
+    {
+     "letter": "A",
+     "text": "32% of ANBC"
+    },
+    {
+     "letter": "B",
+     "text": "40% of ANBC"
+    },
+    {
+     "letter": "C",
+     "text": "45% of deposits"
+    },
+    {
+     "letter": "D",
+     "text": "50% of credit"
+    }
+   ]
+  },
+  {
+   "num": 15,
+   "text": null,
+   "answer": "C",
+   "q": "The Economic Survey is authored by",
+   "options": [
+    {
+     "letter": "A",
+     "text": "RBI"
+    },
+    {
+     "letter": "B",
+     "text": "NITI Aayog"
+    },
+    {
+     "letter": "C",
+     "text": "Department of Economic Affairs under the CEA"
+    },
+    {
+     "letter": "D",
+     "text": "Ministry of Statistics"
+    }
+   ]
+  }
+ ],
+ "answer_key": {
+  "1": "C",
+  "9": "B",
+  "2": "C",
+  "10": "B",
+  "3": "B",
+  "11": "C",
+  "4": "B",
+  "12": "A",
+  "5": "B",
+  "13": "C",
+  "6": "B",
+  "14": "B",
+  "7": "B",
+  "15": "C",
+  "8": "A"
+ },
+ "traps": [
+  "GDP at market prices vs GVA at basic prices: the wedge is product taxes minus product subsidies, not income taxes.",
+  "A hike in repo tightens; a cut in CRR is liquidity injection. Do not confuse the price of money with the quantity of money.",
+  "Fiscal deficit already includes interest payments; primary deficit removes them. The Budget’s debt-GDP figure (55.6) is general government only for state numbers, read the fine print of any MCQ statement.",
+  "SDF absorbs liquidity without collateral; MSF lends against excess SLR. Both are inside the LAF corridor.",
+  "CPI breach of 6 percent once is not failure of the target; failure is three consecutive quarters outside the band."
+ ]
+}

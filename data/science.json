@@ -1,0 +1,390 @@
+{
+ "tables": [],
+ "mcq_drills": [
+  {
+   "num": 1,
+   "text": null,
+   "answer": "A",
+   "q": "ISRO's successful launches in calendar 2026 numbered",
+   "options": [
+    {
+     "letter": "A",
+     "text": "2"
+    },
+    {
+     "letter": "B",
+     "text": "4"
+    },
+    {
+     "letter": "C",
+     "text": "6"
+    },
+    {
+     "letter": "D",
+     "text": "8"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "text": null,
+   "answer": "B",
+   "q": "Gaganyaan's first uncrewed flight (G1) is now targeted for",
+   "options": [
+    {
+     "letter": "A",
+     "text": "December 2026"
+    },
+    {
+     "letter": "B",
+     "text": "the first quarter of 2027"
+    },
+    {
+     "letter": "C",
+     "text": "2028 with astronauts"
+    },
+    {
+     "letter": "D",
+     "text": "2025"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "text": null,
+   "answer": "B",
+   "q": "The humanoid that flies Gaganyaan's uncrewed mission is",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Vayuputra"
+    },
+    {
+     "letter": "B",
+     "text": "Vyommitra"
+    },
+    {
+     "letter": "C",
+     "text": "Gaganmitra"
+    },
+    {
+     "letter": "D",
+     "text": "Antarmitra"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "text": null,
+   "answer": "B",
+   "q": "India's first commercial semiconductor fab under ISM is at",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Sanand, Gujarat"
+    },
+    {
+     "letter": "B",
+     "text": "Dholera, Gujarat"
+    },
+    {
+     "letter": "C",
+     "text": "Jagiroad, Assam"
+    },
+    {
+     "letter": "D",
+     "text": "Mysuru, Karnataka"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "text": null,
+   "answer": "B",
+   "q": "The first ISM plant to begin operations, inaugurated 28 February 2026, is",
+   "options": [
+    {
+     "letter": "A",
+     "text": "CG Semi"
+    },
+    {
+     "letter": "B",
+     "text": "Micron"
+    },
+    {
+     "letter": "C",
+     "text": "Kaynes Semicon"
+    },
+    {
+     "letter": "D",
+     "text": "Tata Electronics"
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "text": null,
+   "answer": "C",
+   "q": "The SHANTI Act, 2025 received presidential assent on",
+   "options": [
+    {
+     "letter": "A",
+     "text": "17 December 2025"
+    },
+    {
+     "letter": "B",
+     "text": "18 December 2025"
+    },
+    {
+     "letter": "C",
+     "text": "20 December 2025"
+    },
+    {
+     "letter": "D",
+     "text": "14 January 2026"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "text": null,
+   "answer": "C",
+   "q": "The SHANTI Act repealed and replaced",
+   "options": [
+    {
+     "letter": "A",
+     "text": "only the Atomic Energy Act 1962"
+    },
+    {
+     "letter": "B",
+     "text": "only the Civil Liability for Nuclear Damage Act 2010"
+    },
+    {
+     "letter": "C",
+     "text": "both"
+    },
+    {
+     "letter": "D",
+     "text": "neither"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "text": null,
+   "answer": "D",
+   "q": "The Nuclear Energy Mission's target for 2047 is",
+   "options": [
+    {
+     "letter": "A",
+     "text": "22 GW"
+    },
+    {
+     "letter": "B",
+     "text": "47 GW"
+    },
+    {
+     "letter": "C",
+     "text": "67 GW"
+    },
+    {
+     "letter": "D",
+     "text": "100 GW"
+    }
+   ]
+  },
+  {
+   "num": 9,
+   "text": null,
+   "answer": "A",
+   "q": "The National Quantum Mission's outlay and nodal department are",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Rs 6,003.65 crore, DST"
+    },
+    {
+     "letter": "B",
+     "text": "Rs 10,371.92 crore, MeitY"
+    },
+    {
+     "letter": "C",
+     "text": "Rs 6,003.65 crore, MeitY"
+    },
+    {
+     "letter": "D",
+     "text": "Rs 10,371.92 crore, DST"
+    }
+   ]
+  },
+  {
+   "num": 10,
+   "text": null,
+   "answer": "B",
+   "q": "The number of operational Thematic Hubs under the National Quantum Mission is",
+   "options": [
+    {
+     "letter": "A",
+     "text": "2"
+    },
+    {
+     "letter": "B",
+     "text": "4"
+    },
+    {
+     "letter": "C",
+     "text": "6"
+    },
+    {
+     "letter": "D",
+     "text": "8"
+    }
+   ]
+  },
+  {
+   "num": 11,
+   "text": null,
+   "answer": "B",
+   "q": "The 2025 Nobel Prize in Physics honoured",
+   "options": [
+    {
+     "letter": "A",
+     "text": "metal-organic frameworks"
+    },
+    {
+     "letter": "B",
+     "text": "macroscopic quantum tunnelling in electric circuits"
+    },
+    {
+     "letter": "C",
+     "text": "peripheral immune tolerance"
+    },
+    {
+     "letter": "D",
+     "text": "gravitational waves"
+    }
+   ]
+  },
+  {
+   "num": 12,
+   "text": null,
+   "answer": "C",
+   "q": "SpaDeX (January 2025) made India the",
+   "options": [
+    {
+     "letter": "A",
+     "text": "second"
+    },
+    {
+     "letter": "B",
+     "text": "third"
+    },
+    {
+     "letter": "C",
+     "text": "fourth"
+    },
+    {
+     "letter": "D",
+     "text": "fifth country to demonstrate spacecraft docking"
+    }
+   ]
+  },
+  {
+   "num": 13,
+   "text": null,
+   "answer": "C",
+   "q": "NISAR was launched on",
+   "options": [
+    {
+     "letter": "A",
+     "text": "PSLV-C58"
+    },
+    {
+     "letter": "B",
+     "text": "GSLV-F14"
+    },
+    {
+     "letter": "C",
+     "text": "GSLV-F16"
+    },
+    {
+     "letter": "D",
+     "text": "LVM3-M5"
+    }
+   ]
+  },
+  {
+   "num": 14,
+   "text": null,
+   "answer": "B",
+   "q": "The MIRV-capable test of Agni-5 in March 2024 was code-named",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Mission Shakti"
+    },
+    {
+     "letter": "B",
+     "text": "Mission Divyastra"
+    },
+    {
+     "letter": "C",
+     "text": "Mission Rakshak"
+    },
+    {
+     "letter": "D",
+     "text": "Mission Vayu"
+    }
+   ]
+  },
+  {
+   "num": 15,
+   "text": null,
+   "answer": "B",
+   "q": "Aditya-L1 observes the Sun from",
+   "options": [
+    {
+     "letter": "A",
+     "text": "a low Earth orbit"
+    },
+    {
+     "letter": "B",
+     "text": "a halo orbit around Sun-Earth L1"
+    },
+    {
+     "letter": "C",
+     "text": "lunar orbit"
+    },
+    {
+     "letter": "D",
+     "text": "Sun-Earth L2"
+    }
+   ]
+  }
+ ],
+ "answer_key": {
+  "1": "A",
+  "2": "B",
+  "3": "B",
+  "4": "B",
+  "5": "B",
+  "6": "C",
+  "7": "C",
+  "8": "D",
+  "9": "A",
+  "10": "B",
+  "11": "B",
+  "12": "C",
+  "13": "C",
+  "14": "B",
+  "15": "B"
+ },
+ "traps": [
+  "G1 is uncrewed: Vyommitra flies it, not astronauts. The crewed flight comes after, targeted around 2028. Any option pairing Gaganyaan's first flight with astronauts is wrong.",
+  "\"Made in India chip\" is not \"made in an Indian fab\": the first chips out of Sanand are packaged and tested there from imported wafers; Dholera is the first wafer fab. Micron packages memory; it does not make wafers in India.",
+  "Nuclear targets: 100 GW is the 2047 vision, 22 GW is 2032. Current capacity is about 9 GW, not 20.",
+  "MOFs won the chemistry Nobel; QKD is communication, not cryptography against quantum computers in the post-quantum sense; and NavIC is regional, not global.",
+  "BrahMos is supersonic, not hypersonic; SpaDeX made India the fourth docking nation, not the second; NISAR flew on a GSLV, not a PSLV.",
+  "EOS-05 (September 2026) is an Earth observation satellite and NVS-03 (October 2026) is a navigation satellite; options love swapping their purposes or their launch vehicles."
+ ]
+}

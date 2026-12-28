@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>UPSC Prep Shelf - free revision kits for Prelims 2027</title>
+<meta name="description" content="Seven free revision kits for UPSC Prelims 2027: polity, economy, geography mapping, environment, history optional, CSAT comprehension and science & technology. Drill banks, traps, one-liner tables and downloads." />
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="assistant.css" />
+</head>
+<body>
+<header class="hero">
+  <h1>UPSC Prep Shelf</h1>
+  <p class="tagline">Seven revision kits for UPSC Prelims 2027, built from the December 2026 runway: what the exam actually asks, drilled and downloadable.</p>
+  <p class="hero-note">Every kit is a docx and a PDF you can download free, no account, no email. Ask the shelf assistant to quiz you, or drill yourself with the buttons below.</p>
+</header>
+<main>
+  <section id="shelf-view">
+    <h2>The seven kits</h2>
+    <div id="kit-grid" class="grid"></div>
+  </section>
+
+  <section id="kit-view" hidden>
+    <button id="back-btn" class="ghost">Back to the shelf</button>
+    <div id="kit-head"></div>
+    <div id="kit-body"></div>
+  </section>
+
+  <section id="quiz-view" hidden>
+    <button id="quiz-back-btn" class="ghost">Leave the drill</button>
+    <div id="quiz-head"></div>
+    <div id="quiz-body"></div>
+    <div id="quiz-scorecard"></div>
+  </section>
+</main>
+
+<section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+  <h2 id="assistant-heading">Ask the shelf</h2>
+  <p>A study assistant runs right on this page: it walks you through the seven kits, drills you with their question banks, and pulls up the traps each kit warns about.</p>
+  <p class="assistant-note">Your messages and this page's data go to the LLM provider you choose in the settings below. You confirm anything that cannot be undone before it happens.</p>
+  <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+  <div id="agent-app">
+    <div data-ns-slot="header"></div>
+    <div class="assistant-panels">
+      <div data-ns-slot="chat"></div>
+      <div data-ns-slot="agents"></div>
+    </div>
+    <div data-ns-slot="settings"></div>
+  </div>
+</section>
+</footer>
+  <p>Built for the 2026-27 cycle. Sources sit inside each kit; numbers carry their dates.</p>
+</section>
+</footer>
+<script type="module" src="script.js"></script>
+<script type="module" src="site.js"></script>
+</body>
+</html>

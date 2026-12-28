@@ -1,0 +1,453 @@
+{
+ "tables": [
+  [
+   [
+    "River",
+    "Rises / enters",
+    "Key tributaries & anchors"
+   ],
+   [
+    "Indus",
+    "Near Lake Mansarovar, Tibet; enters India in Ladakh",
+    "Jhelum, Chenab, Ravi, Beas, Sutlej; flows NW through Ladakh, exits to Pakistan"
+   ],
+   [
+    "Jhelum",
+    "Verinag spring, Kashmir Valley",
+    "Flows through Srinagar and Wular Lake"
+   ],
+   [
+    "Chenab",
+    "Chandra + Bhaga meet at Tandi (HP)",
+    "Largest of the five Punjab rivers"
+   ],
+   [
+    "Ravi",
+    "Kullu hills, near Rohtang",
+    "Historic boundary between India and Pakistan near Lahore"
+   ],
+   [
+    "Beas",
+    "Beas Kund, near Rohtang",
+    "Only one of the five that stays entirely in India"
+   ],
+   [
+    "Sutlej",
+    "Rakas Lake, near Mansarovar; enters India at Shipki La (HP)",
+    "Bhakra Nangal dam; longest of the five"
+   ],
+   [
+    "Ganga",
+    "Bhagirathi (Gangotri) + Alaknanda meet at Devprayag",
+    "Yamuna, Ghaghara, Gandak, Kosi (from north); Son, Damodar (from south)"
+   ],
+   [
+    "Yamuna",
+    "Yamunotri glacier",
+    "Chambal, Sind, Betwa, Ken join from the south (all plateau rivers)"
+   ],
+   [
+    "Kosi",
+    "Nepal Himalaya",
+    "\"Sorrow of Bihar\"; joins Ganga in Katihar district"
+   ],
+   [
+    "Ghaghara (Karnali)",
+    "Nepal/Tibet",
+    "Longest tributary of the Ganga by length"
+   ],
+   [
+    "Brahmaputra",
+    "Chemayungdung glacier, Tibet (Tsangpo); enters as Siang/Dihang in Arunachal",
+    "Subansiri, Manas, Teesta, Lohit; takes a U-turn (Great Bend) around Namcha Barwa"
+   ]
+  ],
+  [
+   [
+    "River",
+    "Rises",
+    "Key tributaries & anchors"
+   ],
+   [
+    "Mahanadi",
+    "Sihawa, Chhattisgarh",
+    "Hirakud dam (longest dam in India); delta in Odisha"
+   ],
+   [
+    "Godavari",
+    "Trimbakeshwar, Nashik (Maharashtra)",
+    "Manjra, Penganga, Wardha, Wainganga, Indravati, Sabari; largest peninsular river"
+   ],
+   [
+    "Krishna",
+    "Mahabaleshwar (Maharashtra)",
+    "Koyna, Tungabhadra, Bhima, Ghataprabha, Malaprabha"
+   ],
+   [
+    "Cauvery",
+    "Talakaveri, Brahmagiri hills (Karnataka)",
+    "Harangi, Hemavati, Kabini, Bhavani, Amaravati; delta in Tamil Nadu"
+   ],
+   [
+    "Narmada",
+    "Amarkantak (Maikal hills)",
+    "West-flowing through a rift valley; estuary into the Gulf of Khambhat; Sardar Sarovar"
+   ],
+   [
+    "Tapi",
+    "Multai, Betul (MP)",
+    "Second west-flowing rift-valley river; Ukai dam"
+   ],
+   [
+    "Luni",
+    "Aravalli near Ajmer",
+    "Only major river of west Rajasthan; turns saltish, ends in the Rann"
+   ],
+   [
+    "Sharavati",
+    "Western Ghats, Karnataka",
+    "Jog Falls (Gersoppa)"
+   ],
+   [
+    "Periyar",
+    "Western Ghats, Kerala",
+    "Idukki dam"
+   ]
+  ],
+  [
+   [
+    "Pass",
+    "Where / range",
+    "Connects or anchors"
+   ],
+   [
+    "Zoji La",
+    "Zanskar range (Ladakh)",
+    "Srinagar to Kargil-Leh; Sinzung La, Namika La on the same road"
+   ],
+   [
+    "Khardung La",
+    "Ladakh Range",
+    "Leh to Nubra Valley; among the highest motorable passes"
+   ],
+   [
+    "Chang La",
+    "Ladakh",
+    "Leh to Pangong Tso"
+   ],
+   [
+    "Shipki La",
+    "HP border, Sutlej gorge",
+    "Route through which the Sutlej enters India"
+   ],
+   [
+    "Rohtang / Atal Tunnel",
+    "Pir Panjal (HP)",
+    "Kullu Valley to Lahaul-Spiti; tunnel bypasses the pass"
+   ],
+   [
+    "Baralacha La",
+    "HP, Manali-Leh axis",
+    "Links Lahaul to Ladakh; sources of Chandra and Bhaga nearby"
+   ],
+   [
+    "Kunzum Pass",
+    "HP",
+    "Lahaul to Spiti valley"
+   ],
+   [
+    "Nathu La, Jelep La",
+    "Sikkim, Himalaya",
+    "Sikkim to Tibet (Chumbi Valley); old Kalimpong-Lhasa trade route"
+   ],
+   [
+    "Bomdi La",
+    "Arunachal Pradesh",
+    "Tezpur (Assam) to Tawang"
+   ],
+   [
+    "Diphu Pass",
+    "Arunachal tri-junction",
+    "India-China-Myanmar tri-junction area"
+   ],
+   [
+    "Lipulekh",
+    "Uttarakhand (Kumaon)",
+    "Kailash-Mansarovar route; tri-junction with Nepal and China"
+   ],
+   [
+    "Mana, Niti",
+    "Uttarakhand",
+    "Mana beyond Badrinath; Niti in the Dhauliganga valley"
+   ],
+   [
+    "Thal Ghat (Kasara)",
+    "Western Ghats, Maharashtra",
+    "Mumbai-Nashik route"
+   ],
+   [
+    "Bhor Ghat",
+    "Western Ghats, Maharashtra",
+    "Mumbai-Pune rail/road corridor"
+   ],
+   [
+    "Pal Ghat (Palakkad Gap)",
+    "Western Ghats, Kerala-TN border",
+    "Coimbatore-Palakkad corridor; widest gap in the Ghats"
+   ]
+  ],
+  [
+   [
+    "Anchor",
+    "Fact"
+   ],
+   [
+    "Total",
+    "103 sites as of 15 Oct 2026, across 28 states/UTs; third highest in the world after the UK (176) and Mexico (144)"
+   ],
+   [
+    "Largest",
+    "Sundarban Wetland, West Bengal (about 4,230 sq km)"
+   ],
+   [
+    "Smallest",
+    "Renuka wetland (HP) and Vembannur wetland complex (TN), both under 1 sq km"
+   ],
+   [
+    "Oldest",
+    "Chilika Lake (Odisha) and Keoladeo NP (Rajasthan), both listed 1 October 1981"
+   ],
+   [
+    "Most sites",
+    "Tamil Nadu 20; Uttar Pradesh second with 14"
+   ],
+   [
+    "Montreux Record",
+    "Two Indian sites: Keoladeo NP and Loktak Lake (sites whose ecological character has changed or is threatened)"
+   ],
+   [
+    "Wetland Cities",
+    "Indore and Udaipur became India's first Ramsar-accredited Wetland Cities in January 2025"
+   ]
+  ],
+  [
+   [
+    "Anchor",
+    "Fact"
+   ],
+   [
+    "Newest (58th)",
+    "Madhav TR, Shivpuri district, Madhya Pradesh - notified March 2025"
+   ],
+   [
+    "Recent run",
+    "55 Dholpur-Karauli (Rajasthan, 2023), 56 Guru Ghasidas-Tamor Pingla (Chhattisgarh), 57 Ratapani (MP), 58 Madhav (MP)"
+   ],
+   [
+    "Largest",
+    "Nagarjunsagar-Srisailam TR, mainly Andhra Pradesh, extending into Telangana"
+   ],
+   [
+    "Most reserves",
+    "Madhya Pradesh, 9 (Kanha, Bandhavgarh, Pench, Panna, Satpura, Sanjay-Dubri, Veerangana Durgavati, Ratapani, Madhav)"
+   ],
+   [
+    "Tiger state",
+    "Madhya Pradesh: highest tiger population (785) in the 2022 All-India Estimation; India total 3,682; the 2026 cycle count is under way"
+   ],
+   [
+    "Map line",
+    "Kanha-Bandhavgarh-Pench sit on the MP-Chhattisgarh-Maharashtra boundary belt; the Kanha-Pench corridor is a standard map pin"
+   ]
+  ],
+  [
+   [
+    "Lake",
+    "State",
+    "Why it is asked"
+   ],
+   [
+    "Chilika",
+    "Odisha",
+    "Largest brackish-water lagoon in India; oldest Ramsar site"
+   ],
+   [
+    "Wular",
+    "J&K",
+    "Largest freshwater lake in India (Jhelum flows through)"
+   ],
+   [
+    "Vembanad",
+    "Kerala",
+    "Longest lake in India; backwater system, Ramsar site"
+   ],
+   [
+    "Sambhar",
+    "Rajasthan",
+    "Largest inland salt-water lake"
+   ],
+   [
+    "Loktak",
+    "Manipur",
+    "Floating islands (phumdis); Keibul Lamjao, the only floating national park; Montreux Record"
+   ],
+   [
+    "Dal",
+    "J&K",
+    "Srinagar city lake"
+   ],
+   [
+    "Pangong Tso",
+    "Ladakh",
+    "Endorheic, brackish, extends into Tibet"
+   ],
+   [
+    "Kolleru",
+    "Andhra Pradesh",
+    "Between Krishna and Godavari deltas; Ramsar site"
+   ]
+  ],
+  [
+   [
+    "Waterway",
+    "Separates / where",
+    "Connects"
+   ],
+   [
+    "Hormuz",
+    "Iran and Oman (Musandam)",
+    "Persian Gulf to Gulf of Oman - oil chokepoint"
+   ],
+   [
+    "Malacca",
+    "Malay Peninsula and Sumatra (Indonesia)",
+    "Andaman Sea to South China Sea - Asia's busiest lane"
+   ],
+   [
+    "Bab-el-Mandeb",
+    "Yemen and Djibouti/Eritrea",
+    "Red Sea to Gulf of Aden"
+   ],
+   [
+    "Gibraltar",
+    "Spain and Morocco",
+    "Mediterranean to Atlantic"
+   ],
+   [
+    "Bering",
+    "Russia (Chukchi) and USA (Alaska)",
+    "Arctic to Pacific"
+   ],
+   [
+    "Palk Strait",
+    "Tamil Nadu and Northern Sri Lanka",
+    "Bay of Bengal to Palk Bay; Adam's Bridge south of it"
+   ],
+   [
+    "Sunda",
+    "Sumatra and Java (Indonesia)",
+    "Java Sea to Indian Ocean"
+   ],
+   [
+    "Magellan / Drake",
+    "Chile / south of South America",
+    "Atlantic to Pacific; Drake is the open-water southern route"
+   ]
+  ]
+ ],
+ "mcq_drills": [],
+ "answer_key": {
+  "1": "West Bengal (about 4,230 sq km, designated 2019).",
+  "2": "Keoladeo National Park (Rajasthan) and Loktak Lake (Manipur).",
+  "3": "Madhav Tiger Reserve, Shivpuri district, Madhya Pradesh.",
+  "4": "Andhra Pradesh (extends into Telangana).",
+  "5": "Tamil Nadu, 20 (Uttar Pradesh is second with 14).",
+  "6": "Nilgiri Hills (north) from the Anaimalai Hills (south), on the Kerala-TN border.",
+  "7": "Srinagar/Kashmir Valley to Kargil-Leh (Ladakh), over the Zanskar range.",
+  "8": "Tibet, through the Chumbi Valley.",
+  "9": "Shipki La, Himachal Pradesh.",
+  "10": "Kosi (joins the Ganga in Katihar district, Bihar).",
+  "11": "Bhimashankar, in the Western Ghats of Maharashtra.",
+  "12": "Manipur; the floating islands are called phumdis.",
+  "13": "Ramsar-accredited Wetland Cities.",
+  "14": "The Andaman Islands from the Nicobar Islands.",
+  "15": "Narmada (rift-valley river, estuary into the Gulf of Khambhat)."
+ },
+ "recall_drills": [
+  {
+   "num": 1,
+   "q": "India's largest Ramsar site, the Sundarban Wetland, is in which state?",
+   "answer": "West Bengal (about 4,230 sq km, designated 2019)."
+  },
+  {
+   "num": 2,
+   "q": "Which two Indian Ramsar sites are on the Montreux Record?",
+   "answer": "Keoladeo National Park (Rajasthan) and Loktak Lake (Manipur)."
+  },
+  {
+   "num": 3,
+   "q": "India's 58th tiger reserve, notified in March 2025, is?",
+   "answer": "Madhav Tiger Reserve, Shivpuri district, Madhya Pradesh."
+  },
+  {
+   "num": 4,
+   "q": "Nagarjunsagar-Srisailam, India's largest tiger reserve, lies mainly in which state?",
+   "answer": "Andhra Pradesh (extends into Telangana)."
+  },
+  {
+   "num": 5,
+   "q": "Which state has the most Ramsar sites, and how many?",
+   "answer": "Tamil Nadu, 20 (Uttar Pradesh is second with 14)."
+  },
+  {
+   "num": 6,
+   "q": "The Pal Ghat gap separates which two hill regions?",
+   "answer": "Nilgiri Hills (north) from the Anaimalai Hills (south), on the Kerala-TN border."
+  },
+  {
+   "num": 7,
+   "q": "Zoji La connects which two regions?",
+   "answer": "Srinagar/Kashmir Valley to Kargil-Leh (Ladakh), over the Zanskar range."
+  },
+  {
+   "num": 8,
+   "q": "Nathu La connects Sikkim with what?",
+   "answer": "Tibet, through the Chumbi Valley."
+  },
+  {
+   "num": 9,
+   "q": "Through which pass does the Sutlej enter India?",
+   "answer": "Shipki La, Himachal Pradesh."
+  },
+  {
+   "num": 10,
+   "q": "Which river is called the Sorrow of Bihar?",
+   "answer": "Kosi (joins the Ganga in Katihar district, Bihar)."
+  },
+  {
+   "num": 11,
+   "q": "The Bhima, a Krishna tributary, rises near which well-known temple hill?",
+   "answer": "Bhimashankar, in the Western Ghats of Maharashtra."
+  },
+  {
+   "num": 12,
+   "q": "Loktak Lake is in which state, and what are its floating islands called?",
+   "answer": "Manipur; the floating islands are called phumdis."
+  },
+  {
+   "num": 13,
+   "q": "Indore and Udaipur became India's first what, in January 2025?",
+   "answer": "Ramsar-accredited Wetland Cities."
+  },
+  {
+   "num": 14,
+   "q": "The Ten Degree Channel separates which two island groups?",
+   "answer": "The Andaman Islands from the Nicobar Islands."
+  },
+  {
+   "num": 15,
+   "q": "Which west-flowing peninsular river forms an estuary, not a delta, and rises at Amarkantak?",
+   "answer": "Narmada (rift-valley river, estuary into the Gulf of Khambhat)."
+  }
+ ]
+}

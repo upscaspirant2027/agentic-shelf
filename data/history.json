@@ -1,0 +1,235 @@
+{
+ "tables": [
+  [
+   [
+    "Block",
+    "What it really tests",
+    "Weight feel"
+   ],
+   [
+    "P1-A: Sources + Harappan + Vedic",
+    "How we know what we know; urban planning, trade; Vedic society/polity shifts",
+    "1-2 Qs"
+   ],
+   [
+    "P1-A: Mauryan + post-Mauryan",
+    "Ashoka and dhamma, Mauryan administration, Sungas/Kushanas, Indo-Roman trade",
+    "2-3 Qs"
+   ],
+   [
+    "P1-A: Gupta + post-Gupta",
+    "Golden-age debate, land grants, varna flux, early medieval roots",
+    "2-3 Qs"
+   ],
+   [
+    "P1-B: Sultanate + regional states",
+    "Iqta system, Delhi Sultanate state, Vijayanagara and foreign accounts",
+    "2-3 Qs"
+   ],
+   [
+    "P1-B: Mughal + Marathas + 18th c.",
+    "Mansabdari/jagir, agrarian crisis, Maratha polity, the 18th-century debate",
+    "2-3 Qs"
+   ],
+   [
+    "P1-B: Bhakti-Sufi + society",
+    "Saint movements as social history, Sufi orders, art and architecture",
+    "1-2 Qs"
+   ],
+   [
+    "P2-A: Company to Crown",
+    "Conquest patterns, land revenue (Permanent Settlement, ryotwari, mahalwari), drain of wealth, 1857",
+    "3-4 Qs"
+   ],
+   [
+    "P2-A: National movement",
+    "1885-1947 phases: Moderates, Extremists, Swadeshi, Gandhi (NCM, CDM, QIM), left and socialists, INA/RIN, partition",
+    "4-5 Qs"
+   ],
+   [
+    "P2-A: Post-1947 consolidation",
+    "Integration of states, reorganisation, land reforms, Nehruvian base",
+    "1-2 Qs"
+   ],
+   [
+    "P2-B: Revolutions and nations",
+    "Industrial Revolution, American and French Revolutions, 1848, German/Italian unification, Russian Revolution",
+    "3-4 Qs"
+   ],
+   [
+    "P2-B: Imperialism to Cold War",
+    "New imperialism and WWI, interwar (fascism, Great Depression), WWII, decolonisation, Cold War to its end",
+    "3-4 Qs"
+   ]
+  ],
+  [
+   [
+    "Weeks",
+    "Focus",
+    "Daily shape"
+   ],
+   [
+    "1-2",
+    "Modern India: company rule to 1857, reform movements",
+    "1 topic + 1 answer"
+   ],
+   [
+    "3-4",
+    "National movement 1885-1947 (the scoring core)",
+    "1 topic + 1 answer"
+   ],
+   [
+    "5",
+    "Post-1947 + Paper II left-overs; first 20-marker set",
+    "2 answers"
+   ],
+   [
+    "6-7",
+    "World history: revolutions, nations, wars",
+    "1 topic + 1 answer"
+   ],
+   [
+    "8-9",
+    "Paper I: ancient-medieval blocks + maps practice",
+    "1 topic + 1 answer"
+   ],
+   [
+    "10",
+    "Full PYQ sections under time (both papers)",
+    "2 timed Qs"
+   ]
+  ]
+ ],
+ "mcq_drills": [],
+ "answer_key": {},
+ "themes": [
+  {
+   "paper": "paper1",
+   "theme": "Harappan town planning and trade; the 'Decline' question ('why did it fall?' has three rival answers, know all three)."
+  },
+  {
+   "paper": "paper1",
+   "theme": "Ashoka's dhamma: what it was, what it was not (state religion debate)."
+  },
+  {
+   "paper": "paper1",
+   "theme": "Gupta age: golden-age claim vs the revisionist reading (untouchability, women's status, labour)."
+  },
+  {
+   "paper": "paper1",
+   "theme": "Land grants and the early-medieval state: the feudalism debate in one page (what Indian feudalism means, who argues what)."
+  },
+  {
+   "paper": "paper1",
+   "theme": "Iqta under the Sultanate; how it differs from the Mughal jagir."
+  },
+  {
+   "paper": "paper1",
+   "theme": "Vijayanagara seen through foreign travellers; why those accounts need handling carefully."
+  },
+  {
+   "paper": "paper1",
+   "theme": "Mansabdari and the Mughal agrarian crisis (the standard explanation chain)."
+  },
+  {
+   "paper": "paper1",
+   "theme": "Bhakti and Sufi movements as social history, not just saints (equalitarian pull, language, lay participation)."
+  },
+  {
+   "paper": "paper1",
+   "theme": "1857: causes, spread, and the nature debate (sepoy mutiny vs first war of independence vs both)."
+  },
+  {
+   "paper": "paper1",
+   "theme": "Drain of wealth: the mechanism, the critics, why it became the nationalist case."
+  },
+  {
+   "paper": "paper1",
+   "theme": "Moderates vs Extremists: methods and the 1907 Surat split."
+  },
+  {
+   "paper": "paper1",
+   "theme": "Gandhi: NCM and its withdrawal, CDM and its rounds, QIM and its limits. Each with trigger-aims-methods-assessment."
+  },
+  {
+   "paper": "paper1",
+   "theme": "Constitutional acts 1909, 1919, 1935: what each changed and why the movement moved on."
+  },
+  {
+   "paper": "paper1",
+   "theme": "Socio-religious reforms: the 19th-century movements with one reformer-line each (Roy, Dayananda, Vivekananda, Sayyid Ahmad Khan, Phule)."
+  },
+  {
+   "paper": "paper1",
+   "theme": "Left, Socialists, INA, RIN 1946: why 1946 is the quiet hinge year of the endgame."
+  },
+  {
+   "paper": "paper1",
+   "theme": "Post-1947: states reorganisation on linguistic lines, and the Nehru-era institutional base."
+  },
+  {
+   "paper": "paper1",
+   "theme": "World: French Revolution causes and legacy; Industrial Revolution social consequences; unification of Germany/Italy; Russian Revolution; rise of fascist regimes; decolonisation patterns in Asia and Africa."
+  }
+ ],
+ "practice_questions": [
+  {
+   "paper": "paper1",
+   "q": "The revolt of 1857 was a seam of many grievances rather than a single plan. Discuss with reference to its causes, spread and suppression."
+  },
+  {
+   "paper": "paper1",
+   "q": "Assess the drain-of-wealth critique as both an economic argument and a nationalist weapon."
+  },
+  {
+   "paper": "paper1",
+   "q": "Why did the Non-cooperation Movement end the way it did, and what did its withdrawal cost the national movement?"
+  },
+  {
+   "paper": "paper1",
+   "q": "Trace the shift in British constitutional policy from the 1909 reforms to the 1935 Act, and the movement's response at each step."
+  },
+  {
+   "paper": "paper1",
+   "q": "The years 1945-47 turned constitutional deadlock into transfer of power. Explain the role of the INA, the RIN revolt and the Cabinet Mission in that turn."
+  },
+  {
+   "paper": "paper1",
+   "q": "Compare the decolonisation experience of Asia and Africa after 1945: why did the patterns differ?"
+  },
+  {
+   "paper": "paper1",
+   "q": "Harappan urbanism: what do its town plans and trade networks tell us about its economy and polity?"
+  },
+  {
+   "paper": "paper1",
+   "q": "Was the Mauryan state centralised in the modern sense? Answer with reference to Ashoka's dhamma and the administration of Kautilya's picture."
+  },
+  {
+   "paper": "paper1",
+   "q": "The Gupta age: examine the golden-age claim against evidence of social and economic change."
+  },
+  {
+   "paper": "paper1",
+   "q": "Discuss the early-medieval land-grant system and the debate it created about Indian feudalism."
+  },
+  {
+   "paper": "paper1",
+   "q": "Mansabdari and jagir: how did this system organise the Mughal elite, and where did it crack?"
+  },
+  {
+   "paper": "paper1",
+   "q": "Read the Bhakti movement as a social movement rather than a religious one. What social changes does that reading reveal?"
+  },
+  {
+   "paper": "paper1",
+   "q": "Write each in 250 words against the clock. Five-point skeleton first (frame, two body blocks, evidence, significance), then the prose."
+  }
+ ],
+ "traps": [
+  "Chronology-itis. Rote chronology without causation reads as a school essay. Always ask: what changed, why, so what.",
+  "Single-voice answers. One historian, one view, repeated everywhere is a monotone. Two views per topic is the floor.",
+  "Paper imbalance. Paper I is bulkier than Paper II but Paper II decides fresh-optional outcomes. Balance the hours by marks, not by page count.",
+  "Skipped extras. Maps and historiography are cheap marks skipped by almost everyone. You will not skip them."
+ ]
+}

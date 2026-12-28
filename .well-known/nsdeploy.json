@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "upsc_prep_shelf",
+      "front_man": "shelf_agent",
+      "aliases": [
+        "upsc_prep_shelf",
+        "shelf_agent"
+      ],
+      "url": "upsc_prep_shelf"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

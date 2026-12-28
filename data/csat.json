@@ -1,0 +1,521 @@
+{
+ "tables": [],
+ "mcq_drills": [],
+ "answer_key": {},
+ "passages": [
+  {
+   "label": "A",
+   "style": "expository",
+   "text": " Urban heat islands form because cities replace vegetation with materials that absorb solar radiation and release it slowly. The effect is not uniform across a city: neighbourhoods with dense tree cover can be several degrees cooler than paved districts a few hundred metres away. Planting programmes therefore reduce peak temperatures where they are planted, but their city-wide effect is modest unless the canopy is continuous. Some planners argue that reflective roofing achieves more per rupee, since a roof needs no land, water, or years of growth. Critics respond that reflective surfaces redirect heat towards pedestrians at street level, so the comfort benefit may not reach the people who most need it.",
+   "questions": [
+    {
+     "num": 1,
+     "q": "According to the passage, urban heat islands arise primarily because cities",
+     "options": [
+      {
+       "letter": "A",
+       "text": "have more people generating body heat"
+      },
+      {
+       "letter": "B",
+       "text": "replace vegetation with heat-absorbing surfaces"
+      },
+      {
+       "letter": "C",
+       "text": "are built in naturally warm regions"
+      },
+      {
+       "letter": "D",
+       "text": "lack tall buildings to shade the streets"
+      }
+     ],
+     "answer": "B"
+    },
+    {
+     "num": 2,
+     "q": "The passage suggests tree-planting programmes have a limited city-wide effect mainly because",
+     "options": [
+      {
+       "letter": "A",
+       "text": "trees absorb carbon rather than heat"
+      },
+      {
+       "letter": "B",
+       "text": "rainfall in cities is unreliable"
+      },
+      {
+       "letter": "C",
+       "text": "the canopy must be continuous to matter at that scale"
+      },
+      {
+       "letter": "D",
+       "text": "planners prefer reflective roofing"
+      }
+     ],
+     "answer": "C"
+    },
+    {
+     "num": 3,
+     "q": "\"Some planners argue\" in the last sentence functions to",
+     "options": [
+      {
+       "letter": "A",
+       "text": "state the author's own conclusion"
+      },
+      {
+       "letter": "B",
+       "text": "present a view the author reports, then weighs"
+      },
+      {
+       "letter": "C",
+       "text": "refute the critics entirely"
+      },
+      {
+       "letter": "D",
+       "text": "explain why cities are warm"
+      }
+     ],
+     "answer": "B"
+    },
+    {
+     "num": 4,
+     "q": "The critics' objection to reflective roofing is that",
+     "options": [
+      {
+       "letter": "A",
+       "text": "it costs more than planting trees"
+      },
+      {
+       "letter": "B",
+       "text": "it may push heat towards people at street level"
+      },
+      {
+       "letter": "C",
+       "text": "roofs cannot hold reflective paint"
+      },
+      {
+       "letter": "D",
+       "text": "it works only in new buildings"
+      }
+     ],
+     "answer": "B"
+    },
+    {
+     "num": 5,
+     "q": "It can be inferred that the author regards the reflective-roofing debate as",
+     "options": [
+      {
+       "letter": "A",
+       "text": "settled in favour of planting"
+      },
+      {
+       "letter": "B",
+       "text": "an open trade-off without a clear winner"
+      },
+      {
+       "letter": "C",
+       "text": "irrelevant to heat-island policy"
+      },
+      {
+       "letter": "D",
+       "text": "an argument about cost only"
+      }
+     ],
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "label": "B",
+   "style": "argumentative",
+   "text": " Digital payment systems in India are often praised for driving financial inclusion, and the praise is partly earned: transaction costs fell, and millions opened accounts. But inclusion measured in accounts is not inclusion measured in use. A large share of opened accounts remain dormant, and the households likeliest to hold them are the ones least confident navigating a smartphone interface. The honest claim is narrower than the loud one: the rails are built, and what remains is the harder, slower work of trust and habit. Until that work is done, celebrating account numbers mistakes the doorway for the room. 6. The author's central claim is that A. digital payments have failed in India B. account counts overstate real financial inclusion C. smartphone interfaces should be simplified D. transaction costs did not actually fall",
+   "questions": [
+    {
+     "num": 7,
+     "q": "\"the praise is partly earned\" signals that the author",
+     "options": [
+      {
+       "letter": "A",
+       "text": "concedes a real gain before qualifying it"
+      },
+      {
+       "letter": "B",
+       "text": "praises the system without reservation"
+      },
+      {
+       "letter": "C",
+       "text": "rejects all evidence of progress"
+      },
+      {
+       "letter": "D",
+       "text": "reports an opposing view with no opinion of it"
+      }
+     ],
+     "answer": "A"
+    },
+    {
+     "num": 8,
+     "q": "The \"harder, slower work of trust and habit\" refers to",
+     "options": [
+      {
+       "letter": "A",
+       "text": "building payment infrastructure"
+      },
+      {
+       "letter": "B",
+       "text": "lowering transaction costs further"
+      },
+      {
+       "letter": "C",
+       "text": "getting households to actually use and rely on accounts"
+      },
+      {
+       "letter": "D",
+       "text": "opening more accounts faster"
+      }
+     ],
+     "answer": "C"
+    },
+    {
+     "num": 9,
+     "q": "\"mistakes the doorway for the room\" is used to convey",
+     "options": [
+      {
+       "letter": "A",
+       "text": "the difficulty of smartphone design"
+      },
+      {
+       "letter": "B",
+       "text": "confusing an entry point with the achieved outcome"
+      },
+      {
+       "letter": "C",
+       "text": "the cost of constructing bank branches"
+      },
+      {
+       "letter": "D",
+       "text": "the risk of digital fraud"
+      }
+     ],
+     "answer": "B"
+    },
+    {
+     "num": 10,
+     "q": "Which statement would the author most likely agree with?",
+     "options": [
+      {
+       "letter": "A",
+       "text": "Every opened account proves financial inclusion."
+      },
+      {
+       "letter": "B",
+       "text": "Dormant accounts are evidence the rails matter more than use."
+      },
+      {
+       "letter": "C",
+       "text": "Infrastructure alone does not complete inclusion."
+      },
+      {
+       "letter": "D",
+       "text": "Financial inclusion in India is now complete."
+      }
+     ],
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "label": "C",
+   "style": "governance, Survey style",
+   "text": " Fiscal federalism in India has been reshaped by the growing weight of cesses and surcharges in the Union's gross tax receipts. Unlike the divisible pool, these levies fall entirely outside the sharing formula with the states, so every percentage point they gain is a percentage point of untouchable revenue. The design is defensible where a levy is strictly tied to a purpose, since earmarking can protect long-horizon spending from annual budget pressure. Yet the recorded purposes have multiplied, and the share of such collections actually spent on the stated purpose is not separately audited. The result is a sharing architecture whose generosity on paper and rigidity in practice point in different directions.",
+   "questions": [
+    {
+     "num": 11,
+     "q": "The passage's core concern is that cesses and surcharges",
+     "options": [
+      {
+       "letter": "A",
+       "text": "are unconstitutional levies"
+      },
+      {
+       "letter": "B",
+       "text": "escape the revenue-sharing formula while their purpose-tying is weakly enforced"
+      },
+      {
+       "letter": "C",
+       "text": "are too small to matter for states"
+      },
+      {
+       "letter": "D",
+       "text": "were abolished by recent finance commissions"
+      }
+     ],
+     "answer": "B"
+    },
+    {
+     "num": 12,
+     "q": "\"untouchable revenue\" means revenue that",
+     "options": [
+      {
+       "letter": "A",
+       "text": "states cannot touch in the sharing formula"
+      },
+      {
+       "letter": "B",
+       "text": "is spent only on health"
+      },
+      {
+       "letter": "C",
+       "text": "the CAG audits separately"
+      },
+      {
+       "letter": "D",
+       "text": "grows faster than GDP"
+      }
+     ],
+     "answer": "A"
+    },
+    {
+     "num": 13,
+     "q": "The author concedes that earmarking is defensible when",
+     "options": [
+      {
+       "letter": "A",
+       "text": "the levy is small"
+      },
+      {
+       "letter": "B",
+       "text": "collections are audited annually"
+      },
+      {
+       "letter": "C",
+       "text": "the levy is strictly tied to its stated purpose"
+      },
+      {
+       "letter": "D",
+       "text": "states agree to the formula"
+      }
+     ],
+     "answer": "C"
+    },
+    {
+     "num": 14,
+     "q": "\"generosity on paper and rigidity in practice point in different directions\" suggests",
+     "options": [
+      {
+       "letter": "A",
+       "text": "the formula looks fair but constrains states unevenly in reality"
+      },
+      {
+       "letter": "B",
+       "text": "the states receive more than the law provides"
+      },
+      {
+       "letter": "C",
+       "text": "paper records are more rigid than practice"
+      },
+      {
+       "letter": "D",
+       "text": "the sharing formula is generous to cesses"
+      }
+     ],
+     "answer": "A"
+    },
+    {
+     "num": 15,
+     "q": "It can be inferred that the author would support",
+     "options": [
+      {
+       "letter": "A",
+       "text": "abolishing all taxation"
+      },
+      {
+       "letter": "B",
+       "text": "separate audit of purpose-linked collections"
+      },
+      {
+       "letter": "C",
+       "text": "removing states from the sharing formula"
+      },
+      {
+       "letter": "D",
+       "text": "raising cess rates further"
+      }
+     ],
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "label": "D",
+   "style": "expository, scope-heavy",
+   "text": " Antibiotic resistance evolves wherever antibiotics create selection pressure, which is to say nearly everywhere they are used. Hospitals concentrate the pressure: resistant strains that arise there spread fastest among patients already weakened. Agriculture adds a second, larger reservoir, since growth-promoting doses given to livestock select for the same resistance genes that later complicate human infections. Surveillance networks track the spread, but tracking is not prevention. Every guidelines document says the same three things: prescribe narrowly, finish courses, and stop routine growth-promotion in livestock. The bottleneck is not knowledge; it is compliance, which is distributed across millions of prescribers and farms and cannot be commanded from a central authority.",
+   "questions": [
+    {
+     "num": 16,
+     "q": "According to the passage, resistance evolves because antibiotics",
+     "options": [
+      {
+       "letter": "A",
+       "text": "mutate bacteria directly into resistant forms"
+      },
+      {
+       "letter": "B",
+       "text": "create selection pressure favouring resistant strains"
+      },
+      {
+       "letter": "C",
+       "text": "are overpriced and overused in hospitals"
+      },
+      {
+       "letter": "D",
+       "text": "weaken patients' immune systems"
+      }
+     ],
+     "answer": "B"
+    },
+    {
+     "num": 17,
+     "q": "The passage calls agriculture's role a \"larger reservoir\" than hospitals' because",
+     "options": [
+      {
+       "letter": "A",
+       "text": "farms employ more people than hospitals"
+      },
+      {
+       "letter": "B",
+       "text": "livestock doses select for genes that later affect human infections"
+      },
+      {
+       "letter": "C",
+       "text": "veterinary antibiotics are stronger"
+      },
+      {
+       "letter": "D",
+       "text": "hospitals no longer prescribe antibiotics"
+      }
+     ],
+     "answer": "B"
+    },
+    {
+     "num": 18,
+     "q": "\"tracking is not prevention\" asserts that",
+     "options": [
+      {
+       "letter": "A",
+       "text": "surveillance networks are useless"
+      },
+      {
+       "letter": "B",
+       "text": "monitoring spread does not by itself stop it"
+      },
+      {
+       "letter": "C",
+       "text": "hospitals should stop reporting data"
+      },
+      {
+       "letter": "D",
+       "text": "prevention is impossible"
+      }
+     ],
+     "answer": "B"
+    },
+    {
+     "num": 19,
+     "q": "The \"bottleneck\" in the last sentence is",
+     "options": [
+      {
+       "letter": "A",
+       "text": "scientific knowledge of resistance"
+      },
+      {
+       "letter": "B",
+       "text": "the number of surveillance networks"
+      },
+      {
+       "letter": "C",
+       "text": "compliance across many prescribers and farms"
+      },
+      {
+       "letter": "D",
+       "text": "the cost of antibiotics"
+      }
+     ],
+     "answer": "C"
+    },
+    {
+     "num": 20,
+     "q": "Which option does NOT widen or distort the passage's scope?",
+     "options": [
+      {
+       "letter": "A",
+       "text": "All resistance originates in hospitals."
+      },
+      {
+       "letter": "B",
+       "text": "Resistance genes selected in livestock can complicate human infections."
+      },
+      {
+       "letter": "C",
+       "text": "Central authorities can command compliance on every farm."
+      },
+      {
+       "letter": "D",
+       "text": "Guidelines have eliminated resistance."
+      }
+     ],
+     "answer": "B"
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "Layer 3 · The reading method",
+  "Read the passage once, at full attention, before looking at the options. Mark, mentally or in the margin, three things: the sentence that states the main claim, every contrast marker (but, however, yet, despite) because the real point usually sits after one, and every scope word (all, some, most, only, may).",
+  "Then go to the options, not back to the passage. Eliminate by rule before you hunt for the right answer:",
+  "an option with a scope word stronger than the passage's (only, always, none, all) is wrong unless the passage says it.",
+  "an option that is factually true about the world but not in the passage is wrong.",
+  "an option that copies four or five words straight from a sentence but reverses or reshuffles the logic is a classic trap; the right answer usually paraphrases, it does not echo.",
+  "an option about a detail from paragraph one when the question asks about the whole passage is over-narrow.",
+  "an option that introduces a new actor, cause, or comparison absent from the passage is invented; eliminate on sight.",
+  "For inference questions, apply the negation test when torn between two options: negate each option and see which one breaks the argument. The one whose negation damages the passage's claim is the inference.",
+  "Layer 4 · The exam arithmetic",
+  "Paper II has 80 questions worth 2.5 marks each; a wrong answer costs 0.833. You need 66.7 to qualify. The comprehension block alone can carry most of that: 25 to 30 questions attempted with an 80% strike rate yields 50 to 60 marks from this block before you touch the easier single-answer items elsewhere in the paper.",
+  "Attempt rule: because the qualifying bar is low, there is no reason to gamble. Attempt every comprehension question where you can eliminate two options; skip only those where all four look plausible. Blind guessing across the paper is what fails candidates who otherwise know the syllabus.",
+  "Timing: the paper gives 120 minutes for 80 questions. Budget no more than 3 minutes per passage plus its questions, and bank time for the numerical and reasoning sets afterwards. If a passage resists two readings, mark the questions you can still eliminate on and move on.",
+  "Drills · Practice passages",
+  "Four original practice passages in the three UPSC styles. Do them timed: one passage plus its questions in under 3 minutes. Answers and one-line explanations are in the key at the end. Cover the key until you finish the set.",
+  "Passage A (expository)",
+  "Urban heat islands form because cities replace vegetation with materials that absorb solar radiation and release it slowly. The effect is not uniform across a city: neighbourhoods with dense tree cover can be several degrees cooler than paved districts a few hundred metres away. Planting programmes therefore reduce peak temperatures where they are planted, but their city-wide effect is modest unless the canopy is continuous. Some planners argue that reflective roofing achieves more per rupee, since a roof needs no land, water, or years of growth. Critics respond that reflective surfaces redirect heat towards pedestrians at street level, so the comfort benefit may not reach the people who most need it."
+ ],
+ "csat_key": {
+  "A": {
+   "1": "B",
+   "2": "C",
+   "3": "B",
+   "4": "B",
+   "5": "B"
+  },
+  "B": {
+   "6": "B",
+   "7": "A",
+   "8": "C",
+   "9": "B",
+   "10": "C"
+  },
+  "C": {
+   "11": "B",
+   "12": "A",
+   "13": "C",
+   "14": "A",
+   "15": "B"
+  },
+  "D": {
+   "16": "B",
+   "17": "B",
+   "18": "B",
+   "19": "C",
+   "20": "B"
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+  "networks": [
+    {
+      "name": "upsc_prep_shelf"
+    }
+  ],
+  "actions": {
+    "version": 1
+  }
+}

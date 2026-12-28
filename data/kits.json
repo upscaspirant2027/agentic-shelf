@@ -1,0 +1,113 @@
+{
+ "shelf": "UPSC Prelims 2027 revision shelf",
+ "updated": "2026-12-27",
+ "kits": [
+  {
+   "id": "polity",
+   "title": "Polity",
+   "section": "Indian Constitution and governance",
+   "description": "Constitution, landmark cases and the article one-pager, with a four-week chapter runway.",
+   "contents": [
+    "2 tables"
+   ],
+   "downloads": {
+    "docx": "https://github.com/upscaspirant2027/upsc-prep-shelf/blob/main/polity/Polity Core Starter.docx",
+    "pdf": "https://github.com/upscaspirant2027/upsc-prep-shelf/blob/main/polity/Polity Core Starter.pdf"
+   },
+   "has_quiz": false
+  },
+  {
+   "id": "economy",
+   "title": "Economy",
+   "section": "National income, inflation, monetary and fiscal policy",
+   "description": "National income, inflation, RBI policy, budget, banking and external sector, with the December 2026 MPC numbers.",
+   "contents": [
+    "15 MCQ drills",
+    "5 traps",
+    "4 tables"
+   ],
+   "downloads": {
+    "docx": "https://github.com/upscaspirant2027/upsc-prep-shelf/blob/main/economy/Economy Core Starter.docx",
+    "pdf": "https://github.com/upscaspirant2027/upsc-prep-shelf/blob/main/economy/Economy Core Starter.pdf"
+   },
+   "has_quiz": true
+  },
+  {
+   "id": "geography",
+   "title": "Geography Mapping",
+   "section": "Rivers, passes, lakes, waterways and mapping anchors",
+   "description": "Rivers, passes, lakes and waterways as mapping anchors, with 15 recall drills.",
+   "contents": [
+    "15 recall drills",
+    "7 tables"
+   ],
+   "downloads": {
+    "docx": "https://github.com/upscaspirant2027/upsc-prep-shelf/blob/main/geography-mapping/Geography Mapping Core Starter.docx",
+    "pdf": "https://github.com/upscaspirant2027/upsc-prep-shelf/blob/main/geography-mapping/Geography Mapping Core Starter.pdf"
+   },
+   "has_quiz": true
+  },
+  {
+   "id": "environment",
+   "title": "Environment & Ecology",
+   "section": "Ecosystems, biodiversity, climate change, pollution",
+   "description": "Ecosystems, biodiversity, Ramsar track, climate architecture, pollution and laws.",
+   "contents": [
+    "15 MCQ drills",
+    "7 traps"
+   ],
+   "downloads": {
+    "docx": "https://github.com/upscaspirant2027/upsc-prep-shelf/blob/main/environment-ecology/Environment & Ecology Core Starter.docx",
+    "pdf": "https://github.com/upscaspirant2027/upsc-prep-shelf/blob/main/environment-ecology/Environment & Ecology Core Starter.pdf"
+   },
+   "has_quiz": true
+  },
+  {
+   "id": "history",
+   "title": "History Optional",
+   "section": "Ancient, medieval, modern India (Papers I and II)",
+   "description": "Ancient, medieval and modern India for History Optional, with recurring themes and answer-writing rules.",
+   "contents": [
+    "4 traps",
+    "17 themes",
+    "13 practice questions",
+    "2 tables"
+   ],
+   "downloads": {
+    "docx": "https://github.com/upscaspirant2027/upsc-prep-shelf/blob/main/history-optional/History Optional Core Starter.docx",
+    "pdf": "https://github.com/upscaspirant2027/upsc-prep-shelf/blob/main/history-optional/History Optional Core Starter.pdf"
+   },
+   "has_quiz": false
+  },
+  {
+   "id": "csat",
+   "title": "CSAT Comprehension",
+   "section": "Reading comprehension rules and practice passages",
+   "description": "Reading comprehension rules in the five UPSC styles, plus four timed practice passages.",
+   "contents": [
+    "17 traps",
+    "4 practice passages"
+   ],
+   "downloads": {
+    "docx": "https://github.com/upscaspirant2027/upsc-prep-shelf/blob/main/csat-comprehension/CSAT Comprehension Core Starter.docx",
+    "pdf": "https://github.com/upscaspirant2027/upsc-prep-shelf/blob/main/csat-comprehension/CSAT Comprehension Core Starter.pdf"
+   },
+   "has_quiz": true
+  },
+  {
+   "id": "science",
+   "title": "Science & Technology",
+   "section": "ISRO, Gaganyaan, semiconductors, nuclear, quantum, AI, biotech",
+   "description": "ISRO, Gaganyaan, semiconductors, nuclear, quantum, AI, biotech and defence one-liners.",
+   "contents": [
+    "15 MCQ drills",
+    "6 traps"
+   ],
+   "downloads": {
+    "docx": "https://github.com/upscaspirant2027/upsc-prep-shelf/blob/main/science-technology/Science & Technology Core Starter.docx",
+    "pdf": "https://github.com/upscaspirant2027/upsc-prep-shelf/blob/main/science-technology/Science & Technology Core Starter.pdf"
+   },
+   "has_quiz": true
+  }
+ ]
+}

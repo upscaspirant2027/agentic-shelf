@@ -1,0 +1,82 @@
+{
+  "brand": "UPSC Prep Shelf Assistant",
+  "networks": [
+    {
+      "name": "upsc_prep_shelf",
+      "front_man": "shelf_agent",
+      "hocon": "./upsc_prep_shelf.network.json",
+      "description": "A study assistant on a shelf of seven free UPSC Prelims 2027 revision kits: it tours the kits, drills you with their question banks, and pulls up the traps each kit warns about.",
+      "tags": [
+        "agentified-website"
+      ],
+      "sample_queries": [
+        "Which kit should I start with for economy?",
+        "What traps does the environment kit warn about?",
+        "Drill me on economy",
+        "Book me a train ticket to Delhi"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local actions only."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "upsc_prep_shelf",
+    "front_man": "shelf_agent",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#b45309"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "upsc_prep_shelf",
+        "front_man": "shelf_agent",
+        "aliases": [
+          "upsc_prep_shelf",
+          "shelf_agent"
+        ],
+        "url": "upsc_prep_shelf"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "data_residency": "browser-only"
+  },
+  "actions": {
+    "module": "./site-actions.js",
+    "export": "SiteActions",
+    "agentTools": [
+      "list_kits",
+      "get_kit",
+      "get_traps",
+      "get_drills",
+      "start_drill",
+      "submit_answer",
+      "reveal_answer",
+      "clear_drill",
+      "start_recall"
+    ],
+    "version": 1,
+    "bridge": "./bridge/action-bridge.html"
+  }
+}

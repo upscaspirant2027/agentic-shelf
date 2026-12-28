@@ -1,0 +1,95 @@
+{
+ "tables": [
+  [
+   [
+    "Week",
+    "Chapters",
+    "Theme",
+    "Why it matters for Prelims"
+   ],
+   [
+    "Week 1 (Dec 8-14)",
+    "Ch 1-4 (historical background, making of the Constitution, salient features, preamble) + Ch 5 (union and its territory)",
+    "Foundations",
+    "Preamble keywords (socialist, secular, integrity: 42nd Amendment) are direct one-liners; historical acts (Regulating Act 1773 to GoI Act 1935) recur as chronology questions"
+   ],
+   [
+    "Week 2 (Dec 15-21)",
+    "Ch 6-9 (citizenship, fundamental rights, DPSP, fundamental duties)",
+    "Rights and duties",
+    "The single highest-yield cluster in the book: Article 21 expansions, Article 19 grounds, Articles 14-18, the DPSP-vs-FR tension, and every added duty"
+   ],
+   [
+    "Week 3 (Dec 22-28)",
+    "Ch 10-12 (amendment, basic structure, Parliament debates) then jump to Part IV-V: President (Ch 17-18), Parliament (Ch 22-24)",
+    "The Union executive and legislature",
+    "Ordinance-making, pardons, money bill procedure, joint sitting, anti-defection: each has produced repeated questions"
+   ],
+   [
+    "Week 4 (Dec 29-31, then early Jan)",
+    "Ch 30-34 (supreme court, high courts, tribunals) + Ch 35-37 (federalism, centre-state relations, interstate councils)",
+    "Judiciary and federalism",
+    "Judicial review, Article 356 use and cases, Finance Commission vs GST Council: reliable question sources"
+   ]
+  ],
+  [
+   [
+    "Case",
+    "Year",
+    "The one line"
+   ],
+   [
+    "Kesavananda Bharati",
+    "1973",
+    "Basic structure doctrine: Parliament cannot amend away the Constitution's identity"
+   ],
+   [
+    "Maneka Gandhi",
+    "1978",
+    "Article 21 procedure must be fair, just and reasonable; rights are not watertight compartments"
+   ],
+   [
+    "Minerva Mills",
+    "1980",
+    "Struck the 42nd Amendment's unlimited amendment power; balance FR-DPSP is basic structure"
+   ],
+   [
+    "SR Bommai",
+    "1994",
+    "Article 356 is judicially reviewable; floor test is the arbiter of majority"
+   ],
+   [
+    "Indra Sawhney",
+    "1992",
+    "50% reservation ceiling; creamy layer excluded for OBCs"
+   ],
+   [
+    "Vishaka",
+    "1997",
+    "International conventions can read into Articles 14, 19, 21 absent domestic law"
+   ],
+   [
+    "NALSA",
+    "2014",
+    "Transgender persons' self-identified gender recognised under Articles 14-21"
+   ],
+   [
+    "Puttaswamy",
+    "2017",
+    "Privacy is intrinsic to Article 21; proportionality test laid down"
+   ],
+   [
+    "Joseph Shine",
+    "2018",
+    "Adultery (Section 497) struck down as unconstitutional"
+   ],
+   [
+    "NJAC verdict",
+    "2015",
+    "99th Amendment struck down; collegium survives as basic structure of judicial independence"
+   ]
+  ]
+ ],
+ "mcq_drills": [],
+ "answer_key": {}
+}

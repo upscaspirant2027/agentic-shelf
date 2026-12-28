@@ -1,0 +1,391 @@
+{
+ "tables": [],
+ "mcq_drills": [
+  {
+   "num": 1,
+   "text": null,
+   "answer": "D",
+   "q": "India's Ramsar site count as of 16 October 2026 is",
+   "options": [
+    {
+     "letter": "A",
+     "text": "85"
+    },
+    {
+     "letter": "B",
+     "text": "89"
+    },
+    {
+     "letter": "C",
+     "text": "93"
+    },
+    {
+     "letter": "D",
+     "text": "103"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "text": null,
+   "answer": "B",
+   "q": "Which Indian wetlands are on the Montreux Record?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Chilika and Sasthamkotta"
+    },
+    {
+     "letter": "B",
+     "text": "Keoladeo and Loktak"
+    },
+    {
+     "letter": "C",
+     "text": "Wular and Harike"
+    },
+    {
+     "letter": "D",
+     "text": "Loktak and Chilika"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "text": null,
+   "answer": "B",
+   "q": "COP31 (Antalya, November 2026) ended with",
+   "options": [
+    {
+     "letter": "A",
+     "text": "A fossil-fuel phase-out cover decision"
+    },
+    {
+     "letter": "B",
+     "text": "No cover decision"
+    },
+    {
+     "letter": "C",
+     "text": "A new collective quantified goal"
+    },
+    {
+     "letter": "D",
+     "text": "Loss-and-damage operationalisation"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "text": null,
+   "answer": "C",
+   "q": "India's NDC 3.0 (approved March 2026) targets an emissions-intensity cut of",
+   "options": [
+    {
+     "letter": "A",
+     "text": "33-35% by 2030"
+    },
+    {
+     "letter": "B",
+     "text": "45% by 2030"
+    },
+    {
+     "letter": "C",
+     "text": "47% by 2035"
+    },
+    {
+     "letter": "D",
+     "text": "50% by 2050"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "text": null,
+   "answer": "B",
+   "q": "The 60 percent non-fossil target in NDC 3.0 refers to",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Electricity generation"
+    },
+    {
+     "letter": "B",
+     "text": "Installed capacity"
+    },
+    {
+     "letter": "C",
+     "text": "Primary energy"
+    },
+    {
+     "letter": "D",
+     "text": "Final energy consumption"
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "text": null,
+   "answer": "B",
+   "q": "CBD COP-17 (October 2026) was held at",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Cali"
+    },
+    {
+     "letter": "B",
+     "text": "Yerevan"
+    },
+    {
+     "letter": "C",
+     "text": "Montreal"
+    },
+    {
+     "letter": "D",
+     "text": "Nairobi"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "text": null,
+   "answer": "B",
+   "q": "Kunming-Montreal GBF Target 3 asks parties to",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Restore 30% of degraded ecosystems"
+    },
+    {
+     "letter": "B",
+     "text": "Conserve 30% of land and seas"
+    },
+    {
+     "letter": "C",
+     "text": "Halve food waste"
+    },
+    {
+     "letter": "D",
+     "text": "Redirect harmful subsidies"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "text": null,
+   "answer": "C",
+   "q": "The potential future cheetah site identified in 2026 is",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Kuno"
+    },
+    {
+     "letter": "B",
+     "text": "Gandhisagar"
+    },
+    {
+     "letter": "C",
+     "text": "Banni Grasslands"
+    },
+    {
+     "letter": "D",
+     "text": "Nauradehi"
+    }
+   ]
+  },
+  {
+   "num": 9,
+   "text": null,
+   "answer": "B",
+   "q": "India's largest Ramsar site by area is",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Chilika"
+    },
+    {
+     "letter": "B",
+     "text": "Sundarbans"
+    },
+    {
+     "letter": "C",
+     "text": "Vembanad"
+    },
+    {
+     "letter": "D",
+     "text": "Point Calimere"
+    }
+   ]
+  },
+  {
+   "num": 10,
+   "text": null,
+   "answer": "C",
+   "q": "The Baku-to-Belem roadmap aims to scale climate finance to",
+   "options": [
+    {
+     "letter": "A",
+     "text": "100 billion dollars"
+    },
+    {
+     "letter": "B",
+     "text": "300 billion dollars"
+    },
+    {
+     "letter": "C",
+     "text": "1.3 trillion dollars a year by 2035"
+    },
+    {
+     "letter": "D",
+     "text": "2 trillion dollars by 2050"
+    }
+   ]
+  },
+  {
+   "num": 11,
+   "text": null,
+   "answer": "B",
+   "q": "Under the EIA Notification 2006, public consultation is generally required for",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Category A"
+    },
+    {
+     "letter": "B",
+     "text": "Category B1"
+    },
+    {
+     "letter": "C",
+     "text": "Category B2"
+    },
+    {
+     "letter": "D",
+     "text": "All categories"
+    }
+   ]
+  },
+  {
+   "num": 12,
+   "text": null,
+   "answer": "B",
+   "q": "Schedule VI of the Wild Life (Protection) Act 1972 covers",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Vermin"
+    },
+    {
+     "letter": "B",
+     "text": "Protected plants"
+    },
+    {
+     "letter": "C",
+     "text": "Invasive aliens"
+    },
+    {
+     "letter": "D",
+     "text": "Schedule-I lookalikes"
+    }
+   ]
+  },
+  {
+   "num": 13,
+   "text": null,
+   "answer": "C",
+   "q": "The Non-fossil share of India's installed power capacity reported in December 2026 is",
+   "options": [
+    {
+     "letter": "A",
+     "text": "44%"
+    },
+    {
+     "letter": "B",
+     "text": "51%"
+    },
+    {
+     "letter": "C",
+     "text": "55.94%"
+    },
+    {
+     "letter": "D",
+     "text": "60%"
+    }
+   ]
+  },
+  {
+   "num": 14,
+   "text": null,
+   "answer": "B",
+   "q": "The Green Credit Programme (2023) covers",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Only tree plantation"
+    },
+    {
+     "letter": "B",
+     "text": "Plantation, water, air and similar actions"
+    },
+    {
+     "letter": "C",
+     "text": "Only renewable energy"
+    },
+    {
+     "letter": "D",
+     "text": "Only waste"
+    }
+   ]
+  },
+  {
+   "num": 15,
+   "text": null,
+   "answer": "B",
+   "q": "Amrit Dharohar is associated with",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Mangroves"
+    },
+    {
+     "letter": "B",
+     "text": "Wetlands and livelihoods around Ramsar sites"
+    },
+    {
+     "letter": "C",
+     "text": "Cheetah reintroduction"
+    },
+    {
+     "letter": "D",
+     "text": "River-linking"
+    }
+   ]
+  }
+ ],
+ "answer_key": {
+  "1": "D",
+  "2": "B",
+  "3": "B",
+  "4": "C",
+  "5": "B",
+  "6": "B",
+  "7": "B",
+  "8": "C",
+  "9": "B",
+  "10": "C",
+  "11": "B",
+  "12": "B",
+  "13": "C",
+  "14": "B",
+  "15": "B"
+ },
+ "traps": [
+  "Ramsar listing is a designation under a treaty, not a legal protected-area category under the Wildlife Act; Keoladeo can be both a national park, a Ramsar site and a World Heritage site at once.",
+  "Kyoto bound developed countries; Paris does not bind NDC numbers on anyone. COP31 producing no cover decision is not the same as the COP failing entirely — individual decisions can still be adopted.",
+  "60 percent non-fossil is installed capacity, not generation; solar capacity is not the same as generation because of the capacity factor.",
+  "Biosphere reserve zoning (core, buffer, transition) is UNESCO-flavoured and state-notified; a tiger reserve's core is a critical tiger habitat under the Wildlife Act. Different instruments, similar words.",
+  "Schedule I of the Wildlife Act is for species; Schedule VI is for plants. CITES appendices and Wildlife Act schedules are different lists with different purposes.",
+  "Carbon sink (absorbs and stores) vs carbon credit (a tradable certificate) vs carbon neutrality (netting emissions against removals) — three different ideas that examiners swap.",
+  "AQI uses 8 pollutants for sub-indices; the NAAQS lists 12. NCAP's original target was 20-30 percent PM reduction by 2024 against 2017; the revised target is up to 40 percent by 2026."
+ ]
+}
