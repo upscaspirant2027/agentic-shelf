@@ -160,3 +160,9 @@ class SiteActions {
 }
 
 export { SiteActions };
+
+// The runtime's action loader (runtime/action-transport.js loadActionModule) imports this
+// module and calls a top-level registerActions; the SiteActions class is the registry body.
+export async function registerActions(actions) {
+  SiteActions.registerActions(actions);
+}
