@@ -29,6 +29,16 @@ The page works fully without the assistant; the assistant is an addition, not a 
 
 Other agent websites can run this network from its URL (reads only, until a bridge shares writes).
 
+## Linked sites
+
+The shelf's agent calls two partner sites, each after the visitor agrees on a consent card:
+
+- Deadline Desk — `https://deadline-desk-agent.pages.dev/deadline_desk` — open prize contests and hackathons, with entry deadlines.
+- FactGate — `https://factgate.vercel.app/factgate` — an ALLOW / CAUTION / BLOCK check on an agent site before connecting to or paying it.
+
+Their origins are the only ones in `allowed_peers`; the peer policy stays closed for everything else.
+
+
 ## Tests
 
 ```

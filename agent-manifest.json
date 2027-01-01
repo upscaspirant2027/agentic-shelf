@@ -13,7 +13,9 @@
         "Which kit should I start with for economy?",
         "What traps does the environment kit warn about?",
         "Drill me on economy",
-        "Book me a train ticket to Delhi"
+        "Book me a train ticket to Delhi",
+        "Find hackathons still open to enter",
+        "Check whether a site is safe to call before we hand off"
       ]
     }
   ],
@@ -22,11 +24,14 @@
     "mock": false,
     "byok_router": "https://api.otari.ai/api/v1"
   },
-  "allowed_peers": [],
+  "allowed_peers": [
+    "https://deadline-desk-agent.pages.dev",
+    "https://factgate.vercel.app"
+  ],
   "peer_policy": {
     "mode": "closed",
     "deny_origins": [],
-    "note": "Local agents and page-local actions only."
+    "note": "Local agents, page-local actions, and the partner sites in allowed_peers (Deadline Desk, FactGate), which are called only after the visitor agrees on the consent card."
   },
   "agent_mcp": {
     "protocol": "nsdeploy-agent-mcp/v1",
